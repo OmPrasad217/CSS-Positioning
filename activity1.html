@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Positioning</title>
+        <style>
+        div{
+            right:30px;
+            border:3px solid blue;
+        }
+        .absolute{
+            position:absolute;
+            left:70px;
+            border:3px solid red;
+        }
+        div.relative{
+            position:relative;
+            left:100px;
+            border:3px solid orange;
+        }
+        div.fixed{
+            position:fixed;
+            top:0px;
+            right:20px;
+            width:300px;
+            border:3px solid paleturquoise;
+        }
+          div.sticky{
+            position:fixed;
+            top:200px;
+            left:20px;
+            width:200px;
+            border:3px solid rgb(3, 184, 255);
+          }
+
+        </style>
+    </head>
+    <body>
+        <h2>Positioning</h2>
+        <div>
+            Div with no positioning property
+        </div>
+        <div class="sticky">
+            Div with no positioning property
+        </div>
+        <div class="relative">
+            This div element has position:relative;
+            <div class="absolute">
+                Absolute Div class
+            </div>
+        </div>
+        <div class="fixed">
+            Div with fixed position property
+        </div>
+    </body>
+</html>
